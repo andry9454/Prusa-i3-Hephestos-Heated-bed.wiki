@@ -7,8 +7,8 @@
 
 3)Upgrade the firmware 
 
-  Install the arduino software IDE http://www.arduino.cc/en/Main/Software
-  Select Tools -> Board -> Arduino Mega 2560 or your microcontroller 
-  Select the correct serial port in Tools ->Serial Port 
-  Open Marlin.pde
-  Click the Upload button
+  1. Install the arduino software IDE http://www.arduino.cc/en/Main/Software
+  2. Select Tools -> Board -> Arduino Mega 2560 or your microcontroller 
+  3. Select the correct serial port in Tools ->Serial Port 
+  4. Open Marlin.pde
+  5. Click the Upload button
