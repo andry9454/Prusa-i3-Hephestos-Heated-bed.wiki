@@ -1,6 +1,6 @@
 ### PRUSA I3 HEPHESTOS HEATED BED UPGRADE GUIDE
 
-1)Buy an heated bed with a thermoresistor and upgrade your power supply
+1)Buy an heated bed with a 100K thermistor and upgrade your power supply
 
 2)Connect them as shown in figure 
 ![](http://reprap.org/mediawiki/images/thumb/6/6d/Rampswire14.svg/600px-Rampswire14.svg.png)
